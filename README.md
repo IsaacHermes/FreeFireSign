@@ -1,4 +1,4 @@
-# parallel-aob-finder
+# freefiresign
 
 Um scanner de assinatura de memória (AoBScan) ultra rápido e paralelo, desenvolvido em C++ nativo utilizando APIs nativas do Windows (Win32). Projetado especificamente para escanear a memória virtual do emulador BlueStacks (`HD-Player.exe`) e extrair offsets dinâmicos em tempo real.
 
