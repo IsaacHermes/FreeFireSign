@@ -1,0 +1,28 @@
+# Visual Studio temporary files
+.vs/
+x64/
+Debug/
+Release/
+AobFinder/x64/
+AobFinder/Debug/
+AobFinder/Release/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# C++ compiling artifacts
+*.obj
+*.lkg
+*.tlog
+*.lastbuildstate
+*.idb
+*.pdb
+*.ilk
+*.exe
+*.lib
+*.dll
+*.iobj
+*.ipdb
